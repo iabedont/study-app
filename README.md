@@ -4,7 +4,7 @@ Repositorio tecnico para study-app.
 
 ## Introduccion
 
-study-app implementa un banco de preguntas modular para practica y evaluacion rapida de contenidos de Telecomunicaciones.
+study-app implementa un banco de preguntas modular para practica y evaluacion rapida de contenidos de tematica general.
 
 Enfoque:
 - Operacion sencilla en entorno Linux.
@@ -21,6 +21,11 @@ Componentes:
 - config/: Plantillas de configuracion por entorno [DEV/STAGE/PROD].
 - scripts/: Automatizacion operativa [BOOTSTRAP/CI/AUDIT].
 - tests/: Casos de validacion [UNIT/INTEGRATION].
+
+Dominio de contenido:
+- Categorias libres definidas por [NOMBRE_DE_CATEGORIA].
+- Preguntas de opcion multiple y verdadero/falso.
+- Reutilizable para cursos tecnicos, humanisticos o mixtos.
 
 Flujo base:
 1. Carga del dataset desde questions.js.

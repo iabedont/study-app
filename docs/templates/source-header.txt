@@ -1,0 +1,7 @@
+/*
+ * Project Name: study-app
+ * Author: Andres Bedon (adark)
+ * Affiliation: Universidad Tecnica del Norte
+ * Status: 5th Semester Student
+ * License: MIT
+ */

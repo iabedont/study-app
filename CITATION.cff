@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "Study App: Modular Question Bank for Telecommunications and Engineering"
+message: "If you use this educational software, please cite it as below."
+type: software
+authors:
+  - family-names: "Bedón Torres"
+    given-names: "Iván Andrés"
+    email: iabedont@utn.edu.ec
+    affiliation: "Universidad Técnica del Norte"
+repository-code: "https://github.com/iabedont/study-app"
+url: "https://iabedont.github.io/study-app/"
+abstract: >
+  A lightweight, responsive web questionnaire application built in vanilla HTML5, CSS3,
+  and JavaScript for academic evaluation and active recall practice in telecommunications
+  and engineering topics.
+keywords:
+  - Educational Technology
+  - Question Bank
+  - Telecommunications
+  - Web Application
+  - Active Recall
+license: MIT
+version: 1.0.0
+date-released: 2026-11-27
+preferred-citation:
+  type: software
+  authors:
+    - family-names: "Bedón Torres"
+      given-names: "Iván Andrés"
+      email: iabedont@utn.edu.ec
+      affiliation: "Universidad Técnica del Norte"
+  title: "Study App: Modular Question Bank for Telecommunications and Engineering"
+  year: 2026
+  publisher:
+    name: "GitHub"
+  url: "https://iabedont.github.io/study-app/"
